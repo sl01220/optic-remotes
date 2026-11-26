@@ -1,0 +1,38 @@
+SmartIR -> packs/smartir/smartir.tar.gz (version 2026-11-05.3dca407.1)
+======================================================================
+
+source files read: 512
+source files converted: 489
+source files left out:
+    no code could be converted (Xiaomi / Raw)                    13
+    not valid JSON                                               1
+    no code could be converted (Broadlink / Base64)              9
+remotes written (.ir files): 541
+remotes by kind:
+    ACs                                                          462
+    Fans                                                         15
+    Lights                                                       6
+    Media_Players                                                58
+codes in the source: 161819
+buttons converted: 142894
+buttons in the .ir files (a remote split by mode has its Off and the like in each file): 142946
+codes that only repeat another button of their remote (a setting that changes nothing; left out): 15605
+codes left out, by reason:
+    Xiaomi's packed format (not decoded here)                    2643
+    empty                                                        477
+    Broadlink length field does not fit the packet               79
+    not a Broadlink infrared packet                              65
+    radio (433 / 315 MHz), not infrared                          21
+    a note, not a code                                           12
+    not a plausible signal: a pulse over 60 ms                   11
+    not base64                                                   10
+    not a plausible signal: a duration under 60 us               1
+    not a list of durations                                      1
+notes:
+    remotes split into one file per mode (over 1200 buttons)     16
+lookup lists (Find my remote): 13 pieces, 3707681 bytes; 541 remotes listed, 105480 recordings to compare by likeness
+sizes:
+    download (tar.gz), bytes                                     10066992
+    installed on the device, bytes                               200458009
+    .ir files as text, bytes                                     196748795
+sha256: 9eceac8231f4c2a00013ab6d9df784a4087c98bed88bdb6b4c2936264fa68145

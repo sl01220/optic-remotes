@@ -1,0 +1,22 @@
+optic-remotes is a collection of infrared remote databases made by other people, repackaged
+for Optic Suite. There is no single licence for the whole repository:
+
+EACH PACK KEEPS THE LICENCE OF THE DATABASE IT WAS MADE FROM.
+
+  packs/flipper-irdb/   Flipper-IRDB, https://github.com/Lucaslhm/Flipper-IRDB
+                        CC0 1.0 Universal (public domain dedication).
+                        Full text: packs/flipper-irdb/LICENSE
+
+  packs/smartir/        SmartIR, https://github.com/smartHomeHub/SmartIR
+                        MIT License, Copyright (c) 2019 Vassilis Panos.
+                        Full text: packs/smartir/LICENSE (it is also inside the archive and
+                        must stay with every copy of the pack or of a substantial part of it).
+
+The licence text of each source is beside its pack, word for word, together with an
+ATTRIBUTION.md that names the source and the commit it was taken at.
+
+The files written for this repository itself (README.md, this file, packs.json and the
+CONVERSION.txt reports) are dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The data is offered "as is", without warranty of any kind.

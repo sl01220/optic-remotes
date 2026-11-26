@@ -1,0 +1,120 @@
+{
+ "format": 1,
+ "updated": "2026-11-26",
+ "packs": [
+  {
+   "id": "flipper-irdb",
+   "role": "base",
+   "title": "Flipper-IRDB",
+   "description": "The main database: TVs, audio, projectors, fans, air conditioners and more",
+   "source": {
+    "name": "Flipper-IRDB",
+    "url": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "licence": "CC0-1.0",
+    "commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d",
+    "date": "2026-04-11"
+   },
+   "version": "2026-04-11.d126fb1.1",
+   "date": "2026-04-11",
+   "counts": {
+    "remotes": 1957,
+    "buttons": 36017,
+    "kinds": {
+     "ACs": 158,
+     "Air_Purifiers": 19,
+     "Audio_and_Video_Receivers": 103,
+     "Bidet": 4,
+     "Blu-Ray": 56,
+     "CCTV": 6,
+     "CD_Players": 33,
+     "Cable_Boxes": 49,
+     "Cameras": 36,
+     "Car_Multimedia": 20,
+     "Clocks": 1,
+     "Computers": 1,
+     "Consoles": 8,
+     "Converters": 11,
+     "DVB-T": 10,
+     "DVD_Players": 30,
+     "Digital_Signs": 7,
+     "Dust_Collectors": 1,
+     "Fans": 155,
+     "Fireplaces": 18,
+     "Handicap_Ceiling_Lifts": 1,
+     "Head_Units": 5,
+     "Heaters": 34,
+     "Humidifiers": 14,
+     "KVM": 1,
+     "LED_Lighting": 168,
+     "Laserdisc": 3,
+     "MiniDisc": 2,
+     "Miscellaneous": 131,
+     "Monitors": 8,
+     "Multimedia": 10,
+     "Picture_Frames": 5,
+     "Projectors": 126,
+     "SoundBars": 106,
+     "Speakers": 69,
+     "Streaming_Devices": 25,
+     "TV_Tuner": 5,
+     "TVs": 397,
+     "Touchscreen_Displays": 19,
+     "Toys": 36,
+     "Universal_TV_Remotes": 6,
+     "VCR": 26,
+     "Vacuum_Cleaners": 21,
+     "Videoconferencing": 6,
+     "Whiteboards": 5,
+     "Window_cleaners": 2
+    }
+   },
+   "size": {
+    "download": 1171239,
+    "installed": 7493419
+   },
+   "files": [
+    {
+     "path": "packs/flipper-irdb/flipper-irdb.tar.gz",
+     "bytes": 1171239,
+     "sha256": "7dad0c3f751877ec883ab43aec71dc605fef169335ef471487490583de1e0043"
+    }
+   ]
+  },
+  {
+   "id": "smartir",
+   "role": "extra",
+   "title": "SmartIR",
+   "description": "Air conditioners by model (every mode, temperature and fan speed), fans, media players, lights",
+   "source": {
+    "name": "SmartIR",
+    "url": "https://github.com/smartHomeHub/SmartIR",
+    "licence": "MIT",
+    "commit": "3dca407e3c475b57c02c08b97ae521a4ef0bbf43",
+    "date": "2026-11-05"
+   },
+   "version": "2026-11-05.3dca407.1",
+   "date": "2026-11-05",
+   "counts": {
+    "remotes": 541,
+    "buttons": 142946,
+    "kinds": {
+     "ACs": 462,
+     "Fans": 15,
+     "Lights": 6,
+     "Media_Players": 58
+    }
+   },
+   "size": {
+    "download": 10066992,
+    "installed": 200458009
+   },
+   "files": [
+    {
+     "path": "packs/smartir/smartir.tar.gz",
+     "bytes": 10066992,
+     "sha256": "9eceac8231f4c2a00013ab6d9df784a4087c98bed88bdb6b4c2936264fa68145"
+    }
+   ]
+  }
+ ]
+}

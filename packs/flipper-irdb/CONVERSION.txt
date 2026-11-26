@@ -1,0 +1,10 @@
+Flipper-IRDB -> packs/flipper-irdb/flipper-irdb.tar.gz (version 2026-04-11.d126fb1.1)
+=====================================================================================
+
+source: .ir files outside folders whose name starts with '.' or '_' ("_Converted_" is a machine-made copy of another database)
+.ir files taken, unchanged: 1957
+sizes:
+    download (tar.gz), bytes                                     1171239
+    installed on the device, bytes                               7493419
+    .ir files as text, bytes                                     7493419
+sha256: 7dad0c3f751877ec883ab43aec71dc605fef169335ef471487490583de1e0043
