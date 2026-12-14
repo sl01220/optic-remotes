@@ -4,7 +4,7 @@ Infrared remote databases for the **Remote** page of Optic Suite (M5Stack Cardpu
 packed so the device can fetch them in one small download each.
 
 The app reads `packs.json` from this repository
-(`https://raw.githubusercontent.com/zedward856-spec/optic-remotes/main/packs.json`), shows the
+(`https://raw.githubusercontent.com/sl01220/optic-remotes/main/packs.json`), shows the
 packs under **Remote → Extra remotes**, and downloads the archive of the pack you pick. Every
 download is checked against the sha256 in `packs.json` before anything is unpacked.
 
